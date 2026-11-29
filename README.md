@@ -44,6 +44,10 @@ streak removal.
 
 ## Installation
 
+For `infra_360_1` training, the [Colab setup guide](docs/colab.md) uses
+[`requirements-training.txt`](requirements-training.txt). This list avoids the
+machine-local baseline paths described in [issue #2](https://github.com/umfieldrobotics/sonar_splat/issues/2).
+
 Create a conda environment with Python 3.10:
 
 ```bash
@@ -93,7 +97,7 @@ SonarSplat allows for novel view synthesis and 3D reconstruction. We have provid
 Train the model for novel view synthesis on the `infra_360_1` dataset:
 
 ```
-bash scripts/run_nvs_infra_360_1.sh --data_dir <data_dir> --results_dir <results_dir>
+bash scripts/run_nvs_infra_360_1.sh /path/to/infra_360_1 /path/to/results
 ```
 #### Evaluation
 
